@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!--Libreria Toastify-->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <!--css y js-->
+  <link rel="stylesheet" href="style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header id="header">
+      <h2>ECOS ♮</h2>
+    </header>
+
+    <section id="contenedor">
+
+      <div class="contenedor-menu">
+        <ul>
+          <li class="menu-inicio">Inicio</li>
+          <li class="menu-favorito">Favoritos</li>
+        </ul>
+      </div>
+
+      <div class="contenedor-dinamico">
+        
+      </div>
+
+    </section>
+
+    <nav id="reproductor">
+      <a href="https://developer.jamendo.com/"><img src="Jamendo.svg" alt=""></a>
+      <div class="reproductor-container">
+        <audio id="audioMusica"></audio>
+        <button id="btn-play-pause">▶</button>
+        <span id="nombre-cancion-span">Sin canción seleccionada</span>
+      </div>
+    </nav>
+
+  </main>
+</body>
+</html>

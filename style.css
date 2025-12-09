@@ -1,0 +1,281 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Muy importante para evitar descuadres */
+}
+
+body{ 
+    font-family: 'Inter', 'Roboto', 'Segoe UI', sans-serif;
+    background-color: black;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+}
+
+#header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+}
+
+#header h2{
+    color: white;
+}
+
+#contenedor{
+    display: flex;
+    flex: 1;
+}
+
+
+/*
+////////////////////////////////////
+    DIV - CONTENEDOR MENU
+////////////////////////////////////    
+*/
+
+.contenedor-menu{
+    background-color: #777;
+    width: 15%;
+    height: 600px;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.contenedor-menu ul li{
+    list-style: none;
+    font-size: 20px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+.contenedor-menu li:hover {
+    color: rgb(187, 187, 187);
+}
+
+
+/*
+////////////////////////////////////
+    DIV - CONTENEDOR DINAMICO
+////////////////////////////////////
+*/
+
+.contenedor-dinamico{
+    background-color: #777;
+    width: 85%;
+    height: 600px;
+    padding: 40px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+/*
+////////////////////////////////////
+    LISTA DE ALBUMS
+////////////////////////////////////
+*/
+
+.contenedor-dinamico-albums{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-around;
+    list-style: none;
+}
+
+.contenedor-dinamico-albums li{
+    text-align: center;  
+    margin: 30px;
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+.contenedor-dinamico-albums li img{
+    height: 100px;
+    width: 100px;
+}
+
+.contenedor-dinamico-albums li:hover {
+    background: rgb(187, 187, 187);
+    color: white;
+}
+
+
+
+/*
+////////////////////////////////////
+    ALBUM CON LISTA DE MUSICA
+////////////////////////////////////
+*/
+
+.contenedor-dinamico-album-musica{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.contenedor-dinamico-album-musica__header{
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    font-size: 30px;
+}
+
+.contenedor-dinamico-album-musica__header img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+.contenedor-dinamico-album-musica__lista{
+    margin: 30px 0 ;
+}
+.contenedor-dinamico-album-musica__lista ul{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.contenedor-dinamico-album-musica__lista ul li{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+
+.contenedor-dinamico-album-musica__lista ul li button{
+    background: #555;
+    border: none;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.contenedor-dinamico-album-musica__lista ul li:hover {
+    background: rgb(187, 187, 187);
+    color: white;
+}
+
+
+
+/*
+////////////////////////////////////
+    PLAYLIST DE FAVORITOS
+////////////////////////////////////
+*/
+
+.contenedor-dinamico-favoritos h2{
+    margin: 25px;
+}
+
+.contenedor-dinamico-favoritos ul{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.contenedor-dinamico-favoritos ul li{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+
+.contenedor-dinamico-favoritos ul img{
+    height: 50px;
+    border-radius: 50px;
+}
+
+.contenedor-dinamico-favoritos ul li button{
+    background: #555;
+    border: none;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.contenedor-dinamico-favoritos ul li:hover {
+    background: rgb(187, 187, 187);
+    color: white;
+}
+
+.contenedor-dinamico-favoritos-musica{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/*
+////////////////////////////////////
+    ERROR
+////////////////////////////////////
+*/
+.contenedor-dinamico-error{
+    text-align: center;
+}
+
+.contenedor-dinamico-error > *{
+    margin: 20px;
+}
+
+
+/*
+////////////////////////////////////
+    DIV - REPRODUCTOR
+////////////////////////////////////
+*/
+
+#reproductor {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    color: white;
+  }
+
+#reproductor img{
+    position: absolute;
+    left: 40px;
+    bottom: 20px;
+    width: 70px;
+    cursor: pointer;
+}
+  
+.reproductor-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#reproductor button {
+    background: #555;
+    border: none;
+    color: white;
+    height: 40px;
+    width: 50px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#reproductor button:hover {
+    background: #777;
+}
+  
